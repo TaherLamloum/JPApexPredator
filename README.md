@@ -1,53 +1,70 @@
-# 🦖 JPApexPredator
+# 🦖 JPApexPredators
 
-A SwiftUI application that showcases various prehistoric apex predators. Users can browse dinosaurs, view detailed information, and explore their locations on a map.
+A modern SwiftUI application that showcases prehistoric apex predators with a clean user interface, powerful search functionality, detailed information, and interactive maps.
 
-## 📱 Features
+## ✨ Features
 
-- Browse a list of apex predators
-- Search predators by name
-- View detailed information for each predator
-- Interactive map showing predator locations
-- Images and information loaded from a local JSON file
-- Modern SwiftUI interface
+- 🔍 Search predators by name
+- 🦖 Browse detailed predator information
+- 🗺️ View predator locations on an interactive map
+- 📄 Decode local JSON data using Codable
+- 📱 Modern SwiftUI interface with NavigationStack
+- 🌙 Dark Mode support
+
+## 📸 Screenshots
+
+| Home | Details |
+|------|---------|
+| ![](Screenshots/home.png) | ![](Screenshots/details.png) |
+
+| Search | Map |
+|------|------|
+| ![](Screenshots/search.png) | ![](Screenshots/map.png) |
 
 ## 🛠️ Built With
 
 - Swift
 - SwiftUI
-- MapKit
-- JSON Decoding
 - NavigationStack
-
-## 📸 Screenshots
-
-> Screenshots coming soon.
+- MapKit
+- Codable
+- JSON
 
 ## 🚀 Getting Started
 
-1. Clone the repository
+Clone the repository:
 
 ```bash
 git clone https://github.com/TaherLamloum/JPApexPredator.git
 ```
 
-2. Open `JPApexPredators.xcodeproj`
+Open:
 
-3. Run the project using Xcode 16 or later.
+```
+JPApexPredators.xcodeproj
+```
+
+Run the project using Xcode.
 
 ## 📂 Project Structure
 
-- **Models** – Predator data models
-- **Views** – SwiftUI screens
-- **Assets** – Images and icons
-- **JSON** – Local predator data
+```
+JPApexPredators
+│
+├── Models
+├── Views
+├── Assets
+├── JSON
+└── Screenshots
+```
 
 ## 👨‍💻 Author
 
 **Taher Lamloum**
 
-- GitHub: https://github.com/TaherLamloum
+GitHub:
+https://github.com/TaherLamloum
 
 ---
 
-If you like this project, don't forget to ⭐ the repository!
+⭐ If you like this project, consider giving it a star!
